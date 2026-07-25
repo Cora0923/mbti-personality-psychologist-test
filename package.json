@@ -1,0 +1,10 @@
+{
+  "name": "psychology-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "run": "node start.js",
+    "backend": "cd server && node server.js",
+    "frontend": "cd client && npx vite --open"
+  }
+}

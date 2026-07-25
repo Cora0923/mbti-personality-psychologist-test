@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-background text-primary font-sans antialiased; }
+}
+
+@layer components {
+  .btn-primary { @apply px-8 py-3 bg-accent text-white rounded-full font-medium transition-all duration-300 hover:shadow-lg hover:scale-105 active:scale-95; }
+  .btn-secondary { @apply px-8 py-3 border-2 border-primary text-primary rounded-full font-medium transition-all duration-300 hover:bg-primary hover:text-white active:scale-95; }
+  .card { @apply bg-card rounded-2xl shadow-sm p-8 transition-all duration-300 hover:shadow-md; }
+  .progress-bar { @apply h-1 bg-gray-200 rounded-full overflow-hidden; }
+  .progress-fill { @apply h-full bg-accent transition-all duration-500 rounded-full; }
+}
